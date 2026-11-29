@@ -1,0 +1,14 @@
+{
+    "name": {
+        "ar": "\u062a\u0631\u0634\u064a\u062d",
+        "en": "Tarsheeh"
+    },
+    "description": {
+        "ar": "",
+        "en": ""
+    },
+    "author_email": "fdserv.cs@gmail.com",
+    "support_url": "",
+    "repository": "https://github.com/FDserve/tw-tarsheeh",
+    "components": []
+}
